@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blitz Estate - Агентство недвижимости в Москва-Сити</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <div class="menu-toggle">
+                <img src="img/Group 4.svg" alt="Меню">
+                <div class="menu-text">Меню</div>
+            </div>
+
+            <div class="logo-block">
+                <img class="logo" src="img/Group.svg" alt="Blitz Estate">
+                <span class="logo-subtitle">Продажа недвижимости <br> в Москва-Сити</span>
+            </div>
+
+            <div class="contact-block">
+                <p class="phone-number">+7 (495) 199-19-99</p>
+                <button class="btn-outline">Заказать звонок</button>
+            </div>
+
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    АГЕНТСТВО <br>
+                    С МЕЖДУНАРОДНЫМ <br>
+                    ИМЕНЕМ BLITZ ESTATE
+                </h1>
+
+                <p class="hero-description">
+                    Поможем продать, купить и арендовать недвижимость  
+                    в Москве, районе Сити и области
+                </p>
+
+                <div class="stats-block">
+                    <div class="stat-item">
+                        <h2>17</h2>
+                        <span>Работаем в 17 странах</span>
+                    </div>
+
+                    <div class="stat-item">
+                        <h2>1963</h2>
+                        <span>Помогли 1963-м клиентам</span>
+                    </div>
+
+                    <div class="stat-item">
+                        <h2>10</h2>
+                        <span>Лет на рынке недвижимости</span>
+                    </div>
+                </div>
+
+                <div class="gift-promo">
+                    <img class="gift-icon" src="img/Group 2.svg" alt="Подарок">
+                    <p class="gift-text">Пройди тест и получи в подарок бутылку <br> шампанского <span>Veuve Clicquot</span></p>
+                </div>
+
+                   <button class="btn-primary" id="findPropertyBtn" onclick="window.location.href='realty.html'">
+                     Подобрать недвижимость
+                </button>
+            </div>
+ 
+        </section>
+    </div>
+
+    <section class="quiz-section">
+    <div class="quiz-header">
+        <h3 class="quiz-title">Пройти тест из 5 вопросов</h3>
+        <p class="quiz-subtitle">Мы подберём 20 покупателей готовых купить вашу недвижимость в течение 24 часов</p>
+    </div>
+
+    <div class="info-box"></div>
+
+    <div class="quiz-container">
+        <div class="quiz-main">
+            <div class="quiz-card">
+                <div class="quiz-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <span class="progress-text">Вопрос 1 из 5</span>
+                </div>
+                
+                <h4 class="question-title">Выберите местоположение объекта</h4>
+
+                <div class="choices-container">
+                    <label class="choice-option">
+                        <input type="radio" name="location" value="russia" class="choice-input">
+                        <div class="choice-checkmark"></div>
+                        <img src="img/Group 10.png" alt="В России">
+                        <span>В России</span>
+                    </label>
+
+                    <label class="choice-option">
+                        <input type="radio" name="location" value="abroad" class="choice-input">
+                        <div class="choice-checkmark"></div>
+                        <img src="img/Group 10.1.png" alt="За границей">
+                        <span>За границей</span>
+                    </label>
+                </div>
+
+                <div class="quiz-footer">
+                    <span class="questions-counter">Вы ответили на: 0/5 вопросов</span>
+                    <button class="continue-btn" disabled>Продолжить →</button>
+                </div>
+            </div>
+        </div>
+
+        <aside class="quiz-sidebar">
+            <div class="benefits-header">
+                <h4>Преимущества работы с нами</h4>
+            </div>
+            <ul class="benefits-list">
+                <li class="benefit-item" data-completed="false">
+                    <span class="checkmark"></span>
+                    <span class="benefit-text">Поможем Вам приобрести, продать или арендовать необходимую недвижимость</span>
+                </li>
+                <li class="benefit-item" data-completed="false">
+                    <span class="checkmark"></span>
+                    <span class="benefit-text">Продадим вашу недвижимость за 21 день или выкупим сами по стоимости в договоре</span>
+                </li>
+                <li class="benefit-item" data-completed="false">
+                    <span class="checkmark"></span>
+                    <span class="benefit-text">Забронируем понравившуюся квартиру и зафиксируем стоимость для вас на момент бронирования</span>
+                </li>
+            </ul>
+            
+            <div class="quiz-gift">
+                <img src="img/Group 2.svg" alt="Подарок" class="gift-icon">
+                <p class="gift-text">После завершения теста получите в подарок бутылку шампанского <strong>Veuve Clicquot</strong></p>
+            </div>
+        </aside>
+    </div>
+
+</section>
+
+    <section class="services-section">
+        <h2 class="section-title">Наши услуги на международном рынке</h2>
+        <div class="services-grid" id="servicesGrid"></div>
+
+    </section>
+
+   <section class="apartments-section">
+    <div class="apartments-header">
+        <h2 class="section-title">Выберите апартаменты в Москва-Сити</h2>
+        <p class="section-subtitle">Мы включили в наш каталог все апартаменты доступные для покупки в Москва-Сити</p>
+    </div>
+    
+    <div class="filters-container">
+        <div class="filters-header">
+            <h3>Фильтр по цене</h3>
+            <div class="selected-filter" id="selectedFilter">Все апартаменты</div>
+        </div>
+        <ul class="filters-list">
+            <li class="filter-item active" data-filter="all">
+                <div class="filter-content">
+                    <span class="filter-text">Показать все</span>
+                    <span class="filter-count" id="count-all">0</span>
+                </div>
+            </li>
+            <li class="filter-item" data-filter="20-30">
+                <div class="filter-content">
+                    <span class="filter-text">От 20-30 млн</span>
+                    <span class="filter-count" id="count-20-30">0</span>
+                </div>
+            </li>
+            <li class="filter-item" data-filter="30-50">
+                <div class="filter-content">
+                    <span class="filter-text">От 30-50 млн</span>
+                    <span class="filter-count" id="count-30-50">0</span>
+                </div>
+            </li>
+            <li class="filter-item" data-filter="50-100">
+                <div class="filter-content">
+                    <span class="filter-text">От 50-100 млн</span>
+                    <span class="filter-count" id="count-50-100">0</span>
+                </div>
+            </li>
+            <li class="filter-item" data-filter="100+">
+                <div class="filter-content">
+                    <span class="filter-text">Более 100 млн</span>
+                    <span class="filter-count" id="count-100+">0</span>
+                </div>
+            </li>
+        </ul>
+    </div>
+    
+    <div class="apartments-stats">
+        <div class="stats-info">
+            <span class="stats-text">Найдено апартаментов: <strong id="apartmentsFound">0</strong></span>
+            <span class="stats-text">Показано: <strong id="apartmentsShown">0</strong></span>
+        </div>
+    </div>
+    
+    <div class="apartments-grid" id="apartmentsContainer"></div>
+    
+    <div class="load-more-container">
+        <button class="load-more-btn" id="loadMoreBtn">
+            <span class="btn-text">Показать еще</span>
+            <div class="btn-loader" style="display: none;">
+                <div class="loader"></div>
+            </div>
+            <img src="./img/Vector.png" alt="Стрелка" class="arrow-icon">
+        </button>
+        <div class="load-more-info" id="loadMoreInfo"></div>
+    </div>
+
+</section>
+
+    <div id="apartmentModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <img id="modalImage" src="" alt="" class="modal-image">
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalLot"></p>
+                    <div class="modal-details">
+                        <div class="modal-price">
+                            <h3 id="modalPrice"></h3>
+                            <p id="modalArea"></p>
+                        </div>
+                        <div class="modal-stats">
+                            <p id="modalPricePerM2"></p>
+                            <p id="modalFloor"></p>
+                        </div>
+                    </div>
+                    <div class="modal-description">
+                        <h4>Описание</h4>
+                        <p id="modalDesc"></p>
+                    </div>
+                    <div class="modal-features">
+                        <h4>Особенности</h4>
+                        <ul id="modalFeatures"></ul>
+                    </div>
+                    <button class="modal-contact-btn">Связаться с агентом</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="about-section">
+        <div class="about-content">
+            <h2>Blitz Estate - на рынке недвижимости с 2008 года</h2>
+            <p class="about-text">
+                Blitz Estate – международная компания по управлению недвижимостью и финансами. 
+                Основана в 2008 г. в Австрии. На сегодня представлена в Англии, Испании, Латвии, 
+                ОАЭ, Австрии и России, кроме того имеет партнерскую сеть более чем в десяти странах мира.
+            </p>
+            <p class="about-text">
+                Мы предоставляем услуги полного цикла по приобретению и продаже недвижимости 
+                и управлению активами, предоставляя клиентам неизменно высокое качество сервиса.
+            </p>
+            <button class="btn-secondary">Узнать больше</button>
+        </div>
+        
+        <div class="about-gallery">
+            <div class="main-image">
+                <img src="img/фото.png" alt="Офис Blitz Estate">
+            </div>
+            <div class="gallery-grid">
+                <img src="img/фото4.png" alt="Проект 1">
+                <img src="img/фото5.png" alt="Проект 2">
+                <img src="img/фото3.png" alt="Проект 3">
+                <img src="img/фото2.png" alt="Проект 4">
+            </div>
+        </div>
+
+
+    </section>
+
+    <section class="directions-section">
+        <h2>Направления нашего агентства</h2>
+        
+        <div class="directions-grid">
+        </div>
+        
+        <div class="footer-links">
+            <div class="links-column">
+                <a href="#">Blitz Estate – международная</a>
+                <a href="#">компания по управлению</a>
+                <a href="#">недвижимостью и финансами</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="director-section">
+        <div class="director-content">
+            <h2>Руководитель агентства Blitz Estate</h2>
+            <h3>Георгий Мебония</h3>
+            <p>
+                Вице-президент по проектам в ММДЦ «Москва-Сити», Генеральный директор 
+                компании Blitz Estate в России.
+            </p>
+            <p>
+                Имея европейский опыт работы и показывая верность своему делу являемся 
+                стратегическим партнером ММДЦ «Москва-Сити с 2013 года на эксклюзивной 
+                реализации объектов приватных к продаже.
+            </p>
+            <p>
+                Благодаря кропотливому и теплому отношению нам удается быстро и эффективно 
+                оказывать нашим клиентам услуги высочайшего уровня в сфере недвижимости.
+            </p>
+            <button class="btn-primary">Задать вопрос</button>
+        </div>
+        
+        <div class="director-photo">
+            <img src="img/Depositphotos_1351815_original.png" alt="Георгий Мебония">
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <p>
+                    <strong>Время работы:</strong><br>
+                    Пн-Пт: 8:00-23:00, Сб-Вс: 9:00-21:00<br><br>
+                    Пресненская набережная, дом 12 Башня "Федерация"<br>
+                    Восток, 31 этаж, Офис Р<br><br>
+                    ОГРН: 1187746683464<br>
+                    ИНН: 7703462548
+                </p>
+            </div>
+            
+            <div class="footer-logo">
+                <img src="img/Group.svg" alt="Blitz Estate">
+                <p class="logo-text">Продажа недвижимости<br>в Москва-Сити</p>
+            </div>
+            
+            <div class="footer-contact">
+                <p class="contact-phone">+7 (495) 199-19-99</p>
+                <p class="contact-email">moscow@blitz.estate</p>
+                <button class="btn-outline">Заказать звонок</button>
+            </div>
+        </div>
+    </footer>
+
+
+    <div class="side-menu" id="sideMenu"></div>
+    <div class="popup-overlay" id="callbackPopup"></div>
+    <div class="notification" id="notification"></div>
+
+    <script src="main.js"></script>
+    <script src="never.js"></script>
+</body>
+</html>
